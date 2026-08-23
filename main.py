@@ -33,7 +33,7 @@ models.Base.metadata.create_all(bind=engine)
 app = FastAPI(title="Campus Connect Backend API")
 
 # Setup Resend API Key
-resend.api_key = "re_bsKZVQBR_CdrXRxFfBGnVoWWeyNAh5TQQ" 
+resend.api_key = os.getenv("RESEND_API_KEY")
 SECRET_KEY = "supersecretkeyforverification"
 ALGORITHM = "HS256"
 
