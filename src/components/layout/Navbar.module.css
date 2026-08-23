@@ -1,0 +1,77 @@
+.navbar {
+  background-color: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  height: 64px;
+  display: flex;
+  align-items: center;
+}
+
+.navContent {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 100%;
+}
+
+.brand {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--color-primary-600);
+  letter-spacing: -0.025em;
+}
+
+.navLinks {
+  display: flex;
+  align-items: center;
+  gap: var(--space-6);
+}
+
+.navLink {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--color-text-muted);
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.navLink:hover {
+  color: var(--color-text);
+}
+
+.navText {
+  display: none;
+}
+
+@media (min-width: 640px) {
+  .navText {
+    display: inline-block;
+  }
+}
+
+.reputationBadge {
+  background-color: var(--color-warning-100);
+  color: var(--color-warning-600);
+  padding: 0.25rem 0.75rem;
+  border-radius: var(--radius-full);
+  font-size: 0.875rem;
+  font-weight: 600;
+  display: none;
+}
+
+@media (min-width: 768px) {
+  .reputationBadge {
+    display: block;
+  }
+}
+
+.logoutBtn {
+  color: var(--color-text-muted);
+}
+.logoutBtn:hover {
+  color: var(--color-danger-600);
+  background-color: var(--color-danger-100);
+}
